@@ -21,7 +21,7 @@ import static org.springframework.test.web.servlet.result.MockMvcResultMatchers.
 /** Union Framework + JSP 연동 스모크 테스트: 메시지 번들 → 화면 라우팅 → 표준 응답/에러 코드. */
 @SpringBootTest
 @AutoConfigureMockMvc
-class RetirementPocApplicationTests {
+class RetirementApiTests {
 
     private static final String VALID_BODY = "{\"currentAge\":40,\"retirementAge\":60,\"lifeExpectancy\":90,"
             + "\"monthlyRequiredAmount\":2000000,\"inflationRate\":0,\"expectedReturnRate\":0,"

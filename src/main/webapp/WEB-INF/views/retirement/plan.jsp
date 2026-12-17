@@ -3,27 +3,27 @@
 <h1><spring:message code="10094"/></h1>
 
 <form id="planForm" class="card" novalidate>
-    <label><spring:message code="10099"/> <span class="unit">(세)</span>
+    <label><spring:message code="10099"/> <span class="unit">(세)</span> <%-- TODO(lingua): (세) --%>
         <input type="number" name="currentAge" value="40" min="19" max="100" required></label>
-    <label><spring:message code="10013"/> <span class="unit">(세)</span>
+    <label><spring:message code="10013"/> <span class="unit">(세)</span> <%-- TODO(lingua): (세) --%>
         <input type="number" name="retirementAge" value="60" min="20" max="100" required></label>
-    <label><spring:message code="10012"/> <span class="unit">(세)</span>
+    <label><spring:message code="10012"/> <span class="unit">(세)</span> <%-- TODO(lingua): (세) --%>
         <input type="number" name="lifeExpectancy" value="90" min="21" max="120" required></label>
-    <label><spring:message code="10058"/> <span class="unit">(원)</span>
+    <label><spring:message code="10058"/> <span class="unit">(원)</span> <%-- TODO(lingua): (원) --%>
         <input type="number" name="monthlyRequiredAmount" value="3000000" min="0" required></label>
     <label><spring:message code="10017"/> <span class="unit">(%)</span>
         <input type="number" name="inflationRate" value="2" min="0" max="20" step="0.1" required></label>
     <label><spring:message code="10016"/> <span class="unit">(%)</span>
         <input type="number" name="expectedReturnRate" value="4" min="0" max="30" step="0.1" required></label>
-    <label><spring:message code="10150"/> <span class="unit">(원)</span>
+    <label><spring:message code="10150"/> <span class="unit">(원)</span> <%-- TODO(lingua): (원) --%>
         <input type="number" name="financialAssetAmount" value="100000000" min="0" required></label>
-    <label><spring:message code="10108"/> <span class="unit">(원)</span>
+    <label><spring:message code="10108"/> <span class="unit">(원)</span> <%-- TODO(lingua): (원) --%>
         <input type="number" name="publicPensionMonthlyAmount" value="1000000" min="0" required></label>
-    <label><spring:message code="10109"/> <span class="unit">(원)</span>
+    <label><spring:message code="10109"/> <span class="unit">(원)</span> <%-- TODO(lingua): (원) --%>
         <input type="number" name="personalPensionMonthlyAmount" value="300000" min="0" required></label>
-    <label><spring:message code="10110"/> <span class="unit">(원)</span>
+    <label><spring:message code="10110"/> <span class="unit">(원)</span> <%-- TODO(lingua): (원) --%>
         <input type="number" name="retirementPensionMonthlyAmount" value="500000" min="0" required></label>
-    <label><spring:message code="10116"/> <span class="unit">(원)</span>
+    <label><spring:message code="10116"/> <span class="unit">(원)</span> <%-- TODO(lingua): (원) --%>
         <input type="number" name="realEstateCashAmount" value="0" min="0" required></label>
     <p id="formError" class="error" role="alert"></p>
     <button type="submit" class="btn"><spring:message code="10094"/></button>

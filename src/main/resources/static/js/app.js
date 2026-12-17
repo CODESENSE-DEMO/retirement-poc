@@ -1,6 +1,7 @@
 /* 화면 공통 스크립트: 확인 모달, AR 연동 상태, 은퇴설계 폼 */
 var App = (function () {
     var AR_LINKED_KEY = 'arLinked';
+    var AR_LINKED_VALUE = 'Y';
 
     // ponytail: UX 분기용 클라이언트 플래그. 서버 인가가 필요한 기능(정보저장 등)이 생기면 JWT 로그인으로 교체.
     function storage() {
@@ -8,13 +9,13 @@ var App = (function () {
     }
 
     function isArLinked() {
-        var s = storage();
-        return !!s && s.getItem(AR_LINKED_KEY) === 'Y';
+        var store = storage();
+        return !!store && store.getItem(AR_LINKED_KEY) === AR_LINKED_VALUE;
     }
 
     function markArLinked() {
-        var s = storage();
-        if (s) s.setItem(AR_LINKED_KEY, 'Y');
+        var store = storage();
+        if (store) store.setItem(AR_LINKED_KEY, AR_LINKED_VALUE);
     }
 
     function confirm(onYes) {
